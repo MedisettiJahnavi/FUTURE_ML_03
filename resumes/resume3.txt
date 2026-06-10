@@ -1,0 +1,16 @@
+Michael Davis
+Full Stack Developer
+
+SKILLS:
+JavaScript, React, Vue.js, Node.js, Python, Java, HTML, CSS, SQL, MongoDB, AWS
+
+EXPERIENCE:
+Full Stack Developer - Web Solutions Inc (2018-Present)
+- Built responsive web applications using React and Vue.js
+- Developed backend services with Python and Node.js
+- Designed and maintained SQL databases
+- Deployed applications on AWS
+
+EDUCATION:
+Bachelor of Science in Software Engineering
+Tech Institute

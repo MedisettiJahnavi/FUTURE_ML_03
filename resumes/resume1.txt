@@ -1,0 +1,16 @@
+John Smith
+Software Engineer
+
+SKILLS:
+Python, Machine Learning, Deep Learning, SQL, Data Analysis, NLP, Flask, Django, JavaScript, React
+
+EXPERIENCE:
+Senior Software Engineer - Tech Company (2020-Present)
+- Developed machine learning models for data analysis
+- Built Python applications using Flask and Django
+- Implemented NLP solutions for text processing
+- SQL database optimization and design
+
+EDUCATION:
+Bachelor of Science in Computer Science
+University of Technology

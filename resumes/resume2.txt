@@ -1,0 +1,16 @@
+Sarah Johnson
+Data Scientist
+
+SKILLS:
+Python, Machine Learning, Deep Learning, Data Analysis, SQL, Pandas, NumPy, Scikit-learn, TensorFlow, Java, C++
+
+EXPERIENCE:
+Data Scientist - Analytics Firm (2019-Present)
+- Developed deep learning models for predictive analysis
+- Applied machine learning algorithms to large datasets
+- Performed SQL queries for data extraction and analysis
+- Created dashboards for data visualization
+
+EDUCATION:
+Master of Science in Data Science
+State University
